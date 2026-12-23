@@ -132,14 +132,14 @@ Sao chép một hoặc cả hai thư mục trong `skills/` vào thư mục skill
 - **Cursor:** `.cursor/skills/` hoặc thư mục skills cấu hình sẵn
 
 ```bash
-git clone https://github.com/<your-username>/humanizer-pro-skills.git
+git clone https://github.com/NDT999/humanizer-pro-skills.git
 cp -r humanizer-pro-skills/skills/humanizer-pro ~/.agents/skills/
 cp -r humanizer-pro-skills/skills/humanize-vietnamese-pro ~/.agents/skills/
 ```
 
 **Windows PowerShell:**
 ```powershell
-git clone https://github.com/<your-username>/humanizer-pro-skills.git
+git clone https://github.com/NDT999/humanizer-pro-skills.git
 Copy-Item -Recurse "humanizer-pro-skills\skills\humanizer-pro" "$env:USERPROFILE\.agents\skills\"
 Copy-Item -Recurse "humanizer-pro-skills\skills\humanize-vietnamese-pro" "$env:USERPROFILE\.agents\skills\"
 ```
